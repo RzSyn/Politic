@@ -1056,3 +1056,14 @@ must not mention ๖ ตุลา, the reform council or its order (see the mist
 So the story's "ม.๑๑๒(๔)" (ประชาธิปัตย์'s bill, coup-era tabs) is a proposed fourth clause of the กบฏ section.
 In the source, section headings sit flush against the number ("มาตรา๒๒๔") while references have a space
 ("มาตรา ๒๑๗"); two sections can share a line, and a heading title can run over two lines.
+
+## Present year is ๒๗๖๒ (set 2026-11-30): end of ภัทร's 18 years
+
+Numbers: ราชวงศ์ ๕๓๐ ปี · ร.๙ ๓๙๒ พรรษา (๓๙๓ on 5 Dec ๒๗๖๒) · ครองราชย์ ๓๖๑ ปี · สัปปายะ ๓๘๒ ปี ·
+มหาราช ๔๗๓ / ๕๓๐ ปี (`year_2762.py`). ภัทร: PM ๒๗๔๔–๒๗๖๒, two 8-year terms + 2 years carried over by the
+๒๗๕๙–๒๗๖๐ war with three European countries (unnamed); martial law lifted ๑ เม.ย. ๒๗๖๒, election ๒๙ พ.ย. ๒๗๖๒.
+Story in `story_2753_2762.py` / tab phat-era-2762-tab. The user sent a summary from another chat with ★ on
+their own canon; only ★ items go on the site unless the user picks an unmarked one (they picked the poll line).
+They kept the ๑๖-person cabinet (the summary said ๑๗) and ๓๘๕ / ๕๐๐ seats (the summary's "๕๕%" was /๗๐๐).
+Still open: results of the ๒๗๕๒ general and ๒๗๕๖ mid-term elections, the names of the three commanders
+of ๒๗๕๖ and of the three countries, why Thailand took Laos (laos-kingdom-tab otherwise shows an equal ally).
