@@ -1067,3 +1067,14 @@ their own canon; only ★ items go on the site unless the user picks an unmarked
 They kept the ๑๖-person cabinet (the summary said ๑๗) and ๓๘๕ / ๕๐๐ seats (the summary's "๕๕%" was /๗๐๐).
 Still open: results of the ๒๗๕๒ general and ๒๗๕๖ mid-term elections, the names of the three commanders
 of ๒๗๕๖ and of the three countries, why Thailand took Laos (laos-kingdom-tab otherwise shows an equal ally).
+
+## Present year is ๒๗๖๗ (ม.ค., set 2026-12-07): ช่อ's government
+
+Numbers: ราชวงศ์ ๕๓๕ ปี · ร.๙ ๓๙๗ พรรษา (๓๙๘ on 5 Dec) · ครองราชย์ ๓๖๖ ปี · สัปปายะ ๓๘๗ ปี · มหาราช ๔๗๘ / ๕๓๕
+(`year_2767.py`). PM 37 พรรณิการ์ วานิช (ช่อ), ก้าวไกล, ๗ ธ.ค. ๒๗๖๒– (`pm37_chor.py`): single-party government,
+๓๑๕ seats (a computed figure the user may adjust), third woman PM after ศิริกัญญา and รักชนก. Her cabinet line-up
+is not given: the cabinet tab shows a "ยังไม่ได้บันทึกรายชื่อ" box (set chor1). The war of ๒๗๕๙–๒๗๖๐ was with
+ฝรั่งเศส เยอรมนี สหราชอาณาจักร. Commanders from พ.ค. ๒๗๕๖: พลเอก ศักดิ์ชัย วรเดชานนท์ (ทบ.), พลเรือเอก ธนา สินธุชัย (ทร.),
+พลอากาศเอก ปฐวี เมฆอาภา (ทอ.); not elected back on ๘ พ.ย. ๒๗๖๐. คงฤทธิ์: ผบ.สส. ๒๖๑๗–๒๗๕๖, returned twice
+(ธ.ค. ๒๗๕๐, ๒๗๕๙), adviser from ๑ พ.ย. ๒๗๕๙. The summary calls อัคนี "พลเอก"; the site keeps จอมพล.
+Story: `story_2762_2767.py` (phat-era tab rewritten, chor-era-2767-tab, military-chain, figures, history).
