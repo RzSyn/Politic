@@ -1110,3 +1110,4 @@ without changing the machine's settings:
 ๓๔.๐๑) and collapsed to ๑๖ seats because ภวินท์ twisted the word "ตระกูล" in พิธา's poem into an accusation about the monarchy. The six posters
 are `images/debate74_1..6.jpg` in speaking order (the user attached them last-first). ก้าวไกล made the พ.ร.บ. and พ.ร.ป. that protect the
 institution. → A summary from another chat can skip things "ตามกติกา"; when it says so, ask what was skipped before writing the cause.
+The ศนท. party case (user, 2026-12-28): the offence was **ฝ่าฝืนหรือไม่ปฏิบัติตามมาตรฐานทางจริยธรรมอย่างร้ายแรง**, never insult (ดูหมิ่น).
