@@ -1119,3 +1119,7 @@ story names someone by nickname only, search figures-tab for the nickname before
 
 **ม.๗๐๐ (no media ownership for political officeholders) does not cover YouTube channels** (user, 2026-12-28): every party has one. It means media
 businesses such as 1HD, which สิน left when entering politics; he keeps SIN ARCHIVE.
+
+**Walked out to the wrong parent when copying a row.** Adding คำขวัญ to nsct-tab, one regex climbed from the label to the nearest tr/li/div/p. On the
+new site the rows are bare `<dt>/<dd>`, so it copied the whole list; the validator stayed OK (balanced). → tab_blocks' `split` renders `<dt>/<dd>` on the
+new site and a flex `<div>` row on the old one: handle each explicitly, and look at a screenshot before pushing.
