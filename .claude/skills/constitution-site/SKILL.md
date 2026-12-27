@@ -1097,3 +1097,11 @@ district count (303 by arithmetic, 302 on the user's card), ๒๗๕๒ and ๒
 
 Chrome is no longer installed at the old path: run the CDP scripts with
 `CHROME="C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"` (Edge takes the same flags).
+
+**Canon rule on the monarchy (user, 2026-12-27):** speech is fully free, praise and criticism both; whoever uses the institution as a
+political *tool* "ไม่เหลือ", whichever side they are on. Written up at the end of nsct-party-tab (`monarchy_rule.py`) with the cases
+that show it. New story text must fit this: never write that someone was punished for criticism alone.
+
+**Pushing:** `gh` is git's credential helper and its active account may be nsct-org, which gets 403 on this repo. For one push as RzSyn,
+without changing the machine's settings:
+`git -c credential.https://github.com.helper= -c credential.https://github.com.helper=manager -c credential.https://github.com.username=RzSyn push`
