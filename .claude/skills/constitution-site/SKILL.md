@@ -1116,3 +1116,6 @@ other chat's summary had it with the results).
 
 **สิน = สายสิญจน์ พณิชไพโรจน์** (figures-tab, SIN ARCHIVE, photo `images/Rz.png`): the new RZ and head of the ศนท. party in ๒๗๗๕ (user). → When a
 story names someone by nickname only, search figures-tab for the nickname before writing them as a new person.
+
+**ม.๗๐๐ (no media ownership for political officeholders) does not cover YouTube channels** (user, 2026-12-28): every party has one. It means media
+businesses such as 1HD, which สิน left when entering politics; he keeps SIN ARCHIVE.
