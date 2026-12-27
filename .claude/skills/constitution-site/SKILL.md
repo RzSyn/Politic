@@ -1111,3 +1111,5 @@ without changing the machine's settings:
 are `images/debate74_1..6.jpg` in speaking order (the user attached them last-first). ก้าวไกล made the พ.ร.บ. and พ.ร.ป. that protect the
 institution. → A summary from another chat can skip things "ตามกติกา"; when it says so, ask what was skipped before writing the cause.
 The ศนท. party case (user, 2026-12-28): the offence was **ฝ่าฝืนหรือไม่ปฏิบัติตามมาตรฐานทางจริยธรรมอย่างร้ายแรง**, never insult (ดูหมิ่น).
+The hashtag #สถาบันไม่ควรนำมาใช้เป็นเครื่องมือทางการเมือง broke out right after ภวินท์'s words on ๑๔ พ.ย. ๒๗๗๔, not on election day (user; the
+other chat's summary had it with the results).
