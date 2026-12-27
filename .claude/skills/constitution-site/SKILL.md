@@ -1113,3 +1113,6 @@ institution. → A summary from another chat can skip things "ตามกติ
 The ศนท. party case (user, 2026-12-28): the offence was **ฝ่าฝืนหรือไม่ปฏิบัติตามมาตรฐานทางจริยธรรมอย่างร้ายแรง**, never insult (ดูหมิ่น).
 The hashtag #สถาบันไม่ควรนำมาใช้เป็นเครื่องมือทางการเมือง broke out right after ภวินท์'s words on ๑๔ พ.ย. ๒๗๗๔, not on election day (user; the
 other chat's summary had it with the results).
+
+**สิน = สายสิญจน์ พณิชไพโรจน์** (figures-tab, SIN ARCHIVE, photo `images/Rz.png`): the new RZ and head of the ศนท. party in ๒๗๗๕ (user). → When a
+story names someone by nickname only, search figures-tab for the nickname before writing them as a new person.
