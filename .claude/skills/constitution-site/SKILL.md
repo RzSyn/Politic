@@ -1105,3 +1105,8 @@ that show it. New story text must fit this: never write that someone was punishe
 **Pushing:** `gh` is git's credential helper and its active account may be nsct-org, which gets 403 on this repo. For one push as RzSyn,
 without changing the machine's settings:
 `git -c credential.https://github.com.helper= -c credential.https://github.com.helper=manager -c credential.https://github.com.username=RzSyn push`
+
+**The ๒๗๗๔ debate (user's posters, 2026-12-28)** — the other chat's summary had lost the point: ศนท. led the last poll (ธ.ค. ๒๗๗๓, ๔๒.๙๒ to
+๓๔.๐๑) and collapsed to ๑๖ seats because ภวินท์ twisted the word "ตระกูล" in พิธา's poem into an accusation about the monarchy. The six posters
+are `images/debate74_1..6.jpg` in speaking order (the user attached them last-first). ก้าวไกล made the พ.ร.บ. and พ.ร.ป. that protect the
+institution. → A summary from another chat can skip things "ตามกติกา"; when it says so, ask what was skipped before writing the cause.
