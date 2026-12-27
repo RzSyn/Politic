@@ -266,6 +266,11 @@
         "label": "รัฐบาลช่อ ๒๗๖๒–ปัจจุบัน"
       },
       {
+        "id": "nsct-party-tab",
+        "icon": "📘",
+        "label": "พรรค ศนท. ๒๗๖๘–๒๗๗๕"
+      },
+      {
         "id": "orange-party-tab",
         "icon": "🟠",
         "label": "พรรคสีส้ม"

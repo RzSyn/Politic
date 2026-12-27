@@ -1078,3 +1078,22 @@ is รัฐบาลภัทร's exactly, with ช่อ in the PM slot (user
 พลอากาศเอก ปฐวี เมฆอาภา (ทอ.); not elected back on ๘ พ.ย. ๒๗๖๐. คงฤทธิ์: ผบ.สส. ๒๖๑๗–๒๗๕๖, returned twice
 (ธ.ค. ๒๗๕๐, ๒๗๕๙), adviser from ๑ พ.ย. ๒๗๕๙. The summary calls อัคนี "พลเอก"; the site keeps จอมพล.
 Story: `story_2762_2767.py` (phat-era tab rewritten, chor-era-2767-tab, military-chain, figures, history).
+
+## Present year is ๒๗๗๕ (ปลาย ส.ค., set 2026-12-27): still ช่อ's government
+
+Numbers: ราชวงศ์ ๕๔๓ ปี · ร.๙ **๔๐๔ พรรษา** (๔๐๕ on 5 Dec ๒๗๗๕) · ครองราชย์ ๓๗๔ ปี · สัปปายะ ๓๙๕ ปี · มหาราช ๔๘๖ / ๕๔๓ = ๙๐%
+(`year_2775.py`). ร.๙ was born ๕ ธ.ค. ๒๓๗๐: พรรษา = year - ๒๓๗๐ on 5 Dec, one less before it. The ๒๗๖๒ sweep added 10 for a
+9-year move, so ๒๗๖๒ and ๒๗๖๗ were one too high. → Compute year numbers from the base dates, never from the last value.
+
+Story (`story_2767_2775.py`, tabs chor-era-2767-tab and nsct-party-tab): ร่วมพัฒนาแผ่นดิน dissolved ๒๗๖๘ (logo
+`images/logo_ruamphatthana.jpg`), พรรคสมาคม ศนท. ๔๘ → ๑๒๖ → ๑๖, ก้าวไกล ๓๑๕ / ๒๘๘ / ๓๙๙, ดร.ภวินท์ อิสระกุล (RZ) replaced by สิน,
+FS company from ๑ ส.ค. ๒๗๗๕. 9arm = ดร.ธนานนท์. Open: ก้าวไกล's exact seats after the ๒๗๗๕ by-elections (405-406?), its ๒๗๗๔
+district count (303 by arithmetic, 302 on the user's card), ๒๗๕๒ and ๒๗๕๖ results, the fate of the ม.ค. ๒๗๖๗ register bill,
+๒๗๗๒-๒๗๗๓, and ๑ ก.ย. ๒๗๗๕ (not told yet).
+
+**Party cards went stale for years.** The user had to point out that สหายไทยแลนด์ (dissolved ๒๗๕๑) still showed "ดำเนินกิจกรรมอยู่ ·
+พรรคร่วมรัฐบาล"; every status line in parties-tab still said รัฐบาลโรม ๓. → After any election or dissolution, update
+`div.party-status` on every card, and move a dissolved party's card to the red list (`parties()` in the script does both).
+
+Chrome is no longer installed at the old path: run the CDP scripts with
+`CHROME="C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"` (Edge takes the same flags).
